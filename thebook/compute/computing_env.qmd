@@ -1,0 +1,11 @@
+---
+title: Personal Env
+subtitle: Design, Architecture and Keymaps
+---
+
+# Purpose
+
+Build Keyboard driven workflow which is simple , consistent and sustainable
+
+
+# 

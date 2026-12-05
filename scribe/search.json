@@ -88,7 +88,7 @@
     "href": "workflow.html",
     "title": "Workflow & Automation",
     "section": "",
-    "text": "A collection exploring development environments, personal productivity, configuration and automation.\n\nWORKFLOW · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nNeovim IDE\n\n\nSetting up Neovim IDE…\n\n\n\n\n\n\n\n\n\n\nDotfiles\n\n\nDotfiles and automation…\n\n\n\n\n\n\n\n\n\n\nCookie Cutter V2.0\n\n\nDatascience & ML Automation\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "A collection exploring development environments, personal productivity, configuration and automation.\n\nWORKFLOW · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nNeovim IDE\n\n\n\nSetting up Neovim IDE…\n\n\n\n\n\n\n\n\n\n\nDotfiles\n\n\n\nDotfiles and automation…\n\n\n\n\n\n\n\n\n\n\nCookie Cutter V2.0\n\n\n\nDatascience & ML Automation\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "datascience_ml_structure.html",
@@ -438,7 +438,7 @@
     "href": "technical-guide.html",
     "title": "Technical Guide",
     "section": "",
-    "text": "A collection exploring development environments, personal productivity, configuration and automation.\n\nTechnical Guide · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nIntroduction to Docusaurus\n\n\nA static site generator…\n\n\n\n\n\n\n\n\n\n\nDocusaurus to Quarto\n\n\nQuarto - A big migration…\n\n\n\n\n\n\n\n\n\n\nNeovim IDE\n\n\nSetting up Neovim IDE…\n\n\n\n\n\n\n\n\n\n\nDotfiles\n\n\nDotfiles and automation…\n\n\n\n\n\n\n\n\n\n\nCookie Cutter V2.0\n\n\nDatascience & ML Automation\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "A collection exploring development environments, personal productivity, configuration and automation.\n\nTechnical Guide · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nIntroduction to Docusaurus\n\n\n\nA static site generator…\n\n\n\n\n\n\n\n\n\n\nDocusaurus to Quarto\n\n\n\nQuarto - A big migration…\n\n\n\n\n\n\n\n\n\n\nNeovim IDE\n\n\n\nSetting up Neovim IDE…\n\n\n\n\n\n\n\n\n\n\nDotfiles\n\n\n\nDotfiles and automation…\n\n\n\n\n\n\n\n\n\n\nCookie Cutter V2.0\n\n\n\nDatascience & ML Automation\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "llm/ptxintro.html",
@@ -529,7 +529,7 @@
     "href": "llm/index.html",
     "title": "LLMs & DeepSeek",
     "section": "",
-    "text": "A collection exploring large language models, their underlying architecture, GPU execution and the engineering behind DeepSeek.\n\nRESEARCH · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nIntroduction to LLMs\n\n\nAn introduction to large language models…\n\n\n\n\n\n\n\n\n\n\nIntroduction to GPU\n\n\nGPU architecture and execution fundamentals…\n\n\n\n\n\n\n\n\n\n\nIntroduction to PTX\n\n\nParallel Thread Execution and NVIDIA GPUs…\n\n\n\n\n\n\n\n\n\n\nDeepSeekPTX\n\n\nExploring PTX and DeepSeek optimisation…\n\n\n\n\n\n\n\n\n\n\nTokenizer\n\n\nTokenization and embedding representations…\n\n\n\n\n\n\n\n\n\n\nTransformers\n\n\nUnderstanding the transformer architecture…\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "A collection exploring large language models, their underlying architecture, GPU execution and the engineering behind DeepSeek.\n\nRESEARCH · 2026 · QuBiTAi.in\n\n\n\n\n\n\n\n\nIntroduction to LLMs\n\n\n\nAn introduction to large language models…\n\n\n\n\n\n\n\n\n\n\nIntroduction to GPU\n\n\n\nGPU architecture and execution fundamentals…\n\n\n\n\n\n\n\n\n\n\nIntroduction to PTX\n\n\n\nParallel Thread Execution and NVIDIA GPUs…\n\n\n\n\n\n\n\n\n\n\nDeepSeekPTX\n\n\n\nExploring PTX and DeepSeek optimisation…\n\n\n\n\n\n\n\n\n\n\nTokenizer\n\n\n\nTokenization and embedding representations…\n\n\n\n\n\n\n\n\n\n\nTransformers\n\n\n\nUnderstanding the transformer architecture…\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "llm/deepseekptx.html",

@@ -16,6 +16,10 @@ listing:
     - llm/transformers.qmd
     - docusauras.qmd
     - quarto.qmd
+    - title: "FlowOS — Personal Workflow Reference"
+      date: 2026-11-14
+      description: "My personal workflow environment built around Doom Emacs, AeroSpace and SketchyBar."
+      path: flowos.html
     
   sort: "date desc"
   type: default
